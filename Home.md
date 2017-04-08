@@ -2,7 +2,12 @@
 
 Referências sobre diversos assuntos de GP-TI.  
 
-## Perspectiva Histórica   
+## Gerenciamento do Escopo   
 
-### Breve História sobre Cronogramação   
-[link](http://www.mosaicprojects.com.au/PDF_Papers/P042_History%20of%20Scheduing.pdf)
+## Gerenciamento do Tempo      
+
+## Gerenciamento de Custos 
+
+## Gerenciamento da Qualidade  
+
+ 
