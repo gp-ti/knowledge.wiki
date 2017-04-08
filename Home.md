@@ -9,5 +9,9 @@ Referências sobre diversos assuntos de GP-TI.
 ## Gerenciamento de Custos 
 
 ## Gerenciamento da Qualidade  
+   
+## Métodos Ágeis  
+   
+
 
  
