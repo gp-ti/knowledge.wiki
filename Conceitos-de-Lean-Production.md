@@ -32,6 +32,11 @@ Inclui o uso de técnicas ou equipamentos inapropriados (superdimensionados), n�
   
 Defeitos são os desperdícios mais óbvios, mas nem sempre fáceis de serem detectados antes de chegar ao cliente. Um conceito importante é o de prevenir o erro ao invés de detectá-lo (poka-yoke).  
 
+----  
+## Lean Software Development  
+  
+Como os defeitos do Lean Production podem ocorrer dentro do processo de desenvolvimento de software?  
+
  
 
 
