@@ -52,19 +52,14 @@ Estruturar um plano e um cronograma para o projeto
 + Dica 1 - Princípios Ágeis
 Qual o seu princípio ágil favorito?    
 **__Simplicity – the art of maximizing the amount of work not done – is essential__*
++ Dica 2 - Utilize os conceitos do Lean Production e Método Toyota de Produção para evitar os desperdícios (MUDA):
+- Desperdício por Estoque (Inventory): Não deixe acumular trabalho sem validação: o mais rápido possível que um produto do escopo do trabalho termine, deve ser validado. 
+- Desperdício por Movimento: O trabalhador não deve precisar de informações durante a execução de uma parte do trabalho (o que leva ele a se movimentar e buscar informações que não lhe foram entregues previamente). Defina para cada parte do escopo do trabalho o conjunto de insumos necessários para sua realização.
++ Dica 3 - O Manual de Engenharia da NASA aponta os três principais erros no desenvolvimento de uma WBS:
+__Common Errors in Developing a WBS __    
+__There are three common errors found in WBSs. __    
+__**Error 1:** The WBS describes functions, not products. This makes the project manager the only one formally responsible for products.__    
+__**Error 2:** The WBS has branch points that are not consistent with how the WBS elements will be integrated. For instance, in a flight operations system with a distributed architecture, there is typically software associated with hardware items that will be integrated and verified at lower levels of a WBS. It would then be inappropriate to separate hardware and software as if they were separate systems to be integrated at the system level. This would make it difficult to assign accountability for integration and to identify the costs of integrating and testing components of a system.__ 
+__**Error 3:** The WBS is inconsistent with the PBS. This makes it possible that the PBS will not be fully implemented and generally complicates the management process__    
 
-
-Utilize os conceitos do Lean Production e Método Toyota de Produção para evitar os desperdícios (MUDA):
-•	Desperdício por Estoque (Inventory):
-o	Não deixe acumular trabalho sem validação: o mais rápido possível que um produto do escopo do trabalho termine, deve ser validado. 
-•	Desperdício por Movimento:
-o	O trabalhador não deve precisar de informações durante a execução de uma parte do trabalho (o que leva ele a se movimentar e buscar informações que não lhe foram entregues previamente). Defina para cada parte do escopo do trabalho o conjunto de insumos necessários para sua realização.
-
-WBS
-O Manual de Engenharia da NASA aponta os três principais erros no desenvolvimento de uma WBS:
-Common Errors in Developing a WBS 
-There are three common errors found in WBSs. 
-Error 1: The WBS describes functions, not products. This makes the project manager the only one formally responsible for products.
-Error 2: The WBS has branch points that are not consistent with how the WBS elements will be integrated. For instance, in a flight operations system with a distributed architecture, there is typically software associated with hardware items that will be integrated and verified at lower levels of a WBS. It would then be inappropriate to separate hardware and software as if they were separate systems to be integrated at the system level. This would make it difficult to assign accountability for integration and to identify the costs of integrating and testing components of a system. 
-Error 3: The WBS is inconsistent with the PBS. This makes it possible that the PBS will not be fully implemented and generally complicates the management process
 
