@@ -49,13 +49,15 @@ A equipe técnica gostaria de trabalhar utilizando uma metodologia ágil, de for
 ## Exercício    
 Estruturar um plano e um cronograma para o projeto    
 ### Dicas para o Exercício
-+ Dica 1 - Princípios Ágeis
++ Dica 1 - Princípios Ágeis    
+([Princípios Ágeis](http://agilemanifesto.org/principles.html))
 Qual o seu princípio ágil favorito?    
 **__Simplicity – the art of maximizing the amount of work not done – is essential__*
 + Dica 2 - Utilize os conceitos do Lean Production e Método Toyota de Produção para evitar os desperdícios (MUDA):
 - Desperdício por Estoque (Inventory): Não deixe acumular trabalho sem validação: o mais rápido possível que um produto do escopo do trabalho termine, deve ser validado. 
 - Desperdício por Movimento: O trabalhador não deve precisar de informações durante a execução de uma parte do trabalho (o que leva ele a se movimentar e buscar informações que não lhe foram entregues previamente). Defina para cada parte do escopo do trabalho o conjunto de insumos necessários para sua realização.
-+ Dica 3 - O Manual de Engenharia da NASA aponta os três principais erros no desenvolvimento de uma WBS:
++ Dica 3 - O Manual de Engenharia da NASA aponta os três principais erros no desenvolvimento de uma WBS:   
+([Manual de Engenharia da NASA](https://www.nasa.gov/sites/default/files/atoms/files/nasa_systems_engineering_handbook.pdf))    
 _Common Errors in Developing a WBS_
 _There are three common errors found in WBSs_    
 _**Error 1:** The WBS describes functions, not products. This makes the project manager the only one formally responsible for products._    
