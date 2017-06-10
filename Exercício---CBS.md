@@ -26,32 +26,34 @@ As principais funcionalidades do sistema são:
              Cadeira – Família: Bem, Grupo: Móvel, Subgrupo: Equipamento de Escritório    
              Serviço de Limpesa de Cortinas e Percianas– Família: Serviço, Grupo: Serviço de Limpeza, Subgrupo: Serviço de Limpeza de Cortinas
 2. Cadastro de Padrões Descritivos:    
-        Os padrões descritivos indicam se o bem:
-i.	é estocável,
-ii.	é perecível
-iii.	possui controle de lote
-iv.	requer armazenagem especial
-v.	requer inspeção
-vi.	requer manipulação especial
-vii.	etc
-b.	Os padrões descritivos indicam se o serviço:
-i.	Gera bem;
-ii.	Possui diferencial tecnológico
-iii.	etc
-3.	Fluxo de trabalho do registro de bens e serviços
+        Os padrões descritivos indicam se o bem:    
+- é estocável,    
+- é perecível,    
+- possui controle de lote,    
+- requer armazenagem especial    
+- requer inspeção, 
+- requer manipulação especial
+- etc    
+Os padrões descritivos indicam se o serviço:    
+- Gera bem;    
+- Possui diferencial tecnológico,    
+- etc    
+3. Fluxo de trabalho do registro de bens e serviços    
 4.	Fluxo de trabalho da consulta ao catálogo
 5.	Relatórios
 6.	Perfis de Acesso dos usuários
-a.	O sistema proverá sua própria interface para cadastro de usuários e perfis, assim como proverá relatórios de acesso por usuários.
+- O sistema proverá sua própria interface para cadastro de usuários e perfis, assim como proverá relatórios de acesso por usuários.
 7.	O sistema deverá ser provedor de WebServices para consulta a sua base por outros sistemas.
-Expectativas
+## Expectativas
 A equipe técnica gostaria de trabalhar utilizando uma metodologia ágil, de forma a poder controlar seu próprio desenvolvimento. A área de negócio está receosa de usar uma técnica sem a garantia do cumprimento de um escopo e prazo.
-Dicas de Planejamento
-Dica 1:
-O processo de planejamento é um processo de construção de um consenso: Para obter consenso é importante que as partes (inclusive você) estejam dispostas a mudarem suas posições e idéias.
-Dica 2:
-Produza e distribua entre as partes documentos, diagramas, gráficos que ajudem a criar uma visão do escopo do trabalho e a construir um entendimento comum entre as partes. Diferencie o escopo do trabalho do escopo do produto. Referencie todas as partes envolvidas num resultado do escopo do trabalho, não mantenha exclusivamente com a sua equipe.
-Dica 3:
+## Exercício    
+Estruturar um plano e um cronograma para o projeto    
+### Dicas para o Exercício
++ Dica 1 - Princípios Ágeis
+Qual o seu princípio ágil favorito?    
+**__Simplicity – the art of maximizing the amount of work not done – is essential__*
+
+
 Utilize os conceitos do Lean Production e Método Toyota de Produção para evitar os desperdícios (MUDA):
 •	Desperdício por Estoque (Inventory):
 o	Não deixe acumular trabalho sem validação: o mais rápido possível que um produto do escopo do trabalho termine, deve ser validado. 
@@ -66,6 +68,3 @@ Error 1: The WBS describes functions, not products. This makes the project manag
 Error 2: The WBS has branch points that are not consistent with how the WBS elements will be integrated. For instance, in a flight operations system with a distributed architecture, there is typically software associated with hardware items that will be integrated and verified at lower levels of a WBS. It would then be inappropriate to separate hardware and software as if they were separate systems to be integrated at the system level. This would make it difficult to assign accountability for integration and to identify the costs of integrating and testing components of a system. 
 Error 3: The WBS is inconsistent with the PBS. This makes it possible that the PBS will not be fully implemented and generally complicates the management process
 
-Princípios Ágeis:
-Meu princípio ágil favorito:
-Simplicity – the art of maximizing the amount of work not done – is essential.
