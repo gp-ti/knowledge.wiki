@@ -14,19 +14,19 @@ O sistema CBS colabora com outros sistemas incluindo:
 Além do sistema de software, uma equipe da área administrativa será responsável pelo levantamento histórico das aquisições considerando o último ano fiscal, a fim de prover uma base inicial de dados para abastecer o CBS.
    
 ## User-eXperience   
-Uma agência foi contratada para desenvolver a interface de usuário do sistema. Um cronograma com datas foi fornecido pelo GP da agência responsável pelo serviço.   
+Uma agência foi contratada para desenvolver a interface de usuário do sistema. Um cronograma com datas foi fornecido pelo GP da agência responsável pelo serviço.      
+![cronograma agência UX](https://github.com/gp-ti/knowledge/blob/master/cbs-ux.png)
 
- 
-Figura 1 - Cronograma UX
-
-Funcionalidades
-As principais funcionalidades do sistema são:
-1.	Cadastro de padrões de armazenamento: Família, Grupos e Subgrupos
-a.	Exemplo:
-i.	Cadeira – Família: Bem, Grupo: Móvel, Subgrupo: Equipamento de Escritório
-ii.	Serviço de Limpesa de Cortinas e Percianas– Família: Serviço, Grupo: Serviço de Limpeza, Subgrupo: Serviço de Limpeza de Cortinas
-2.	Cadastro de Padrões Descritivos:
-a.	Os padrões descritivos indicam se o bem:
+Figura 1 - Cronograma UX    
+    
+## Funcionalidades    
+As principais funcionalidades do sistema são:    
+1. Cadastro de padrões de armazenamento: Família, Grupos e Subgrupos    
+        Exemplo:    
+             Cadeira – Família: Bem, Grupo: Móvel, Subgrupo: Equipamento de Escritório    
+             Serviço de Limpesa de Cortinas e Percianas– Família: Serviço, Grupo: Serviço de Limpeza, Subgrupo: Serviço de Limpeza de Cortinas
+2. Cadastro de Padrões Descritivos:    
+        Os padrões descritivos indicam se o bem:
 i.	é estocável,
 ii.	é perecível
 iii.	possui controle de lote
